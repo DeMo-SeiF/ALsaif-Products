@@ -1,14 +1,14 @@
 {
   "appName": "Al-Seif - Drug Reference",
-  "version": "5.5.2",
-  "releaseDate": "2026-12-29",
-  "fileName": "AlSeif-DrugReference.apk",
+  "version": "5.5.4",
+  "releaseDate": "2026-12-30",
+  "fileName": "AlSeif-DrugReference-v5.5.4.apk",
   "sizeMB": "14.3",
-  "downloadUrl": ""https://github.com/DeMo-SeiF/ALsaif-Products/releases/latest/download/AlSeif-DrugReference.apk"",
+  "downloadUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases/latest/download/AlSeif-DrugReference-v5.5.4.apk",
   "releasesUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases",
   "changelog": [
-    "إصلاح فك حزمة التحديث التلقائي في نسخة الكمبيوتر (StandaloneLauncher v5.5.2) لتحديث قاعدة البيانات والملفات فوراً (26,278 صنف)",
-    "إصلاح عرض البخاخات الموضعية (مثل CLOSOL) وبخاخات الحلق وتحت اللسان في حاسبة الجرعات وإخفاء حقول الأقراص غير الملائمة وضبط مدة كورس الفطريات (2–4 أسابيع)",
-    "إضافة البطاقة السريرية القياسية المهيكلة (الجرعة حسب الاستطباب، الكلى والكبد، الحمل والرضاعة، وموانع الاستعمال) في الكمبيوتر والموبايل"
+    "إصلاح خطأ 404 عند تحميل التحديثات عبر توحيد رابط التحميل التلقائي مع أحدث Release على GitHub (v5.5.4)",
+    "تحديث رقم الإصدار الداخلي في تطبيق الأندرويد وواجهة التحديثات إلى v5.5.4 لمنع تكرار إشعار التحديث بعد التثبيت",
+    "تسمية مخرجات البناء برقم الإصدار (AlSeif-DrugReference-v5.5.4.apk) داخل مجلد إصدار مستقل (Release_DrugReference_v5.5.4)"
   ]
 }
