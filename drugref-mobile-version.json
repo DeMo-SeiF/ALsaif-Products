@@ -1,14 +1,14 @@
 {
   "appName": "Al-Seif - Drug Reference",
-  "version": "5.5.14",
+  "version": "5.5.26",
   "releaseDate": "2026-12-30",
-  "fileName": "AlSeif-DrugReference-v5.5.14.apk",
+  "fileName": "AlSeif-DrugReference-v5.5.26.apk",
   "sizeMB": "14.3",
-  "downloadUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases/latest/download/AlSeif-DrugReference-v5.5.14.apk",
+  "downloadUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases/latest/download/AlSeif-DrugReference-v5.5.26.apk",
   "releasesUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases",
   "changelog": [
-    "مراجعة وإعادة تصنيف قاعدة البيانات الدوائية بالكامل (26,278 صنف): إصلاح تصنيف أكثر من 900 صنف بينها البخاخات والأيروسول الموضعية (مثل BIVATRACIN وDERMOTRACIN وDIBIOTIMYCIN)، والبودرات والمحاليل الموضعية، وبخاخات الاستنشاق والنيبولايزر، وقطرات الأذن والأنف لمنع ظهورها كأقراص",
-    "توحيد محرك كشف مسار الدواء في الموبايل والكمبيوتر (Single Source of Truth) وإخفاء حقول الأقراص الفموية تماماً للمستحضرات الموضعية",
-    "إصلاح خطأ GitHub 404 في التحديث التلقائي وتوحيد تسمية المخرجات برقم الإصدار (v5.5.14) داخل مجلد Release_DrugReference_v5.5.14"
+    "ضبط مدة الكورس العلاجي في الموبايل والديسكتوب لتكون اختيارية افتراضياً (حسب إرشاد الطبيب المعالج) وإخفاء كميات الزجاجات الوهمية عند عدم تحديد مدة، مع التعبئة التلقائية للكورسات الحادة القصيرة (يوم أو 3 أيام) فقط",
+    "سلامة سريرية وتصنيف قاعدة البيانات (26,278 صنف): تصحيح 39 صنفاً إضافياً (منها CUROSURF وIVERMINE TOP.SUSP. وCITIMEMO CAPSULES وSILISTARKISH F.C.TABS. وأكياس CHOLESTRAN/LOKELMA/HIDRASEC)، وإضافة حواجز Tier 0 (TRAMADOL، CISAPRIDE، ROFECOXIB، PHOLPRINE، RIBAVIRIN) لتصل الشرب/النقط غير المغطاة إلى 0",
+    "القضاء على خطأ المطابقة الجزئية (COLONA داخل PICOLONATE وSPASMOCANULASE_D) لتحقيق 0/26,278 اختلاف توقيت أو وضع بين الديسكتوب والموبايل، وإصلاح 4 ملاحظات عرض في واجهة حاسبة الجرعات"
   ]
 }
