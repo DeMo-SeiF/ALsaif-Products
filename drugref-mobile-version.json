@@ -4,7 +4,7 @@
   "releaseDate": "2026-12-29",
   "fileName": "AlSeif-DrugReference.apk",
   "sizeMB": "14.3",
-  "downloadUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases/download/v5.5.2/AlSeif-DrugReference.apk",
+  "downloadUrl": ""https://github.com/DeMo-SeiF/ALsaif-Products/releases/latest/download/AlSeif-DrugReference.apk"",
   "releasesUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases",
   "changelog": [
     "إصلاح فك حزمة التحديث التلقائي في نسخة الكمبيوتر (StandaloneLauncher v5.5.2) لتحديث قاعدة البيانات والملفات فوراً (26,278 صنف)",
