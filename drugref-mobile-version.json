@@ -1,14 +1,14 @@
 {
   "appName": "Al-Seif - Drug Reference",
-  "version": "5.5.26",
-  "releaseDate": "2026-12-30",
-  "fileName": "AlSeif-DrugReference-v5.5.26.apk",
+  "version": "5.5.27",
+  "releaseDate": "2026-12-31",
+  "fileName": "AlSeif-DrugReference-v5.5.27.apk",
   "sizeMB": "14.3",
-  "downloadUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases/latest/download/AlSeif-DrugReference-v5.5.26.apk",
+  "downloadUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases/latest/download/AlSeif-DrugReference-v5.5.27.apk",
   "releasesUrl": "https://github.com/DeMo-SeiF/ALsaif-Products/releases",
   "changelog": [
-    "ضبط مدة الكورس العلاجي في الموبايل والديسكتوب لتكون اختيارية افتراضياً (حسب إرشاد الطبيب المعالج) وإخفاء كميات الزجاجات الوهمية عند عدم تحديد مدة، مع التعبئة التلقائية للكورسات الحادة القصيرة (يوم أو 3 أيام) فقط",
-    "سلامة سريرية وتصنيف قاعدة البيانات (26,278 صنف): تصحيح 39 صنفاً إضافياً (منها CUROSURF وIVERMINE TOP.SUSP. وCITIMEMO CAPSULES وSILISTARKISH F.C.TABS. وأكياس CHOLESTRAN/LOKELMA/HIDRASEC)، وإضافة حواجز Tier 0 (TRAMADOL، CISAPRIDE، ROFECOXIB، PHOLPRINE، RIBAVIRIN) لتصل الشرب/النقط غير المغطاة إلى 0",
-    "القضاء على خطأ المطابقة الجزئية (COLONA داخل PICOLONATE وSPASMOCANULASE_D) لتحقيق 0/26,278 اختلاف توقيت أو وضع بين الديسكتوب والموبايل، وإصلاح 4 ملاحظات عرض في واجهة حاسبة الجرعات"
+    "إضافة تصنيفات صيدلانية مستقلة للأفلام الفموية سريعة الذوبان (ORAL_ODF_FILM — 46 صنفاً منها METHYLTECHNO وجميع أفلام NERHADOU وEVA PHARMA) وجل الأنف (NASAL_GEL) وأكياس الغسول القلوي الخارجي (WASH_POWDER_SACHET) مع تصحيح 237+ صنفاً (ODT، فوار، لوشن/جل واقي شمس، كبسولات ممتدة التحرر، ADALAT LA، XTANDI، IUD، والمستحضرات التجميلية التي كانت مصنّفة حقن IV)",
+    "إصلاح سلامة سريرية حرجة في محرك الجرعات والمواد الفعالة: نقل حارس العسل للأطفال دون سنة (Infant Botulism) إلى Tier 0، تصحيح مسار الحقن في المخرجات، فصل الفيتامينات (A/B1/B6/B12/C/D/E/K) في canonicalActives وcomposite_key بدلاً من دمجها تحت VITAMIN، وتصحيح ترجمة 46 صنف Vitamin C من «فيتامين ك» إلى «فيتامين سي»",
+    "إزالة 1,208 سجل مكرر قديم بلاحقة (N/A) بأسعار ما قبل الزيادة (القاعدة النظيفة: 25,070 صنف)، توحيد matchesFormFilter وإظهار جميع الأصناف المشتركة عند مسح الباركود على الديسكتوب والموبايل"
   ]
 }
